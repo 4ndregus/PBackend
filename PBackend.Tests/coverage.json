@@ -1,0 +1,254 @@
+{
+  "PBackend.dll": {
+    "C:\\ProyectosVisual\\PBackend\\PBackend\\Program.cs": {
+      "Program": {
+        "System.Void Program::<Main>$(System.String[])": {
+          "Lines": {
+            "4": 0,
+            "9": 0,
+            "12": 0,
+            "13": 0,
+            "16": 0,
+            "17": 0,
+            "19": 0,
+            "22": 0,
+            "23": 0,
+            "24": 0,
+            "25": 0,
+            "26": 0,
+            "29": 0,
+            "32": 0,
+            "35": 0,
+            "37": 0
+          },
+          "Branches": [
+            {
+              "Line": 22,
+              "Offset": 126,
+              "EndOffset": 128,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 0
+            },
+            {
+              "Line": 22,
+              "Offset": 126,
+              "EndOffset": 146,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 0
+            }
+          ]
+        }
+      }
+    },
+    "C:\\ProyectosVisual\\PBackend\\PBackend\\Migrations\\20251204051815_Inicial.cs": {
+      "PBackend.Migrations.Inicial": {
+        "System.Void PBackend.Migrations.Inicial::Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)": {
+          "Lines": {
+            "15": 0,
+            "16": 0,
+            "17": 0,
+            "18": 0,
+            "19": 0,
+            "20": 0,
+            "21": 0,
+            "22": 0,
+            "23": 0,
+            "24": 0,
+            "25": 0,
+            "26": 0,
+            "27": 0,
+            "29": 0,
+            "30": 0,
+            "31": 0,
+            "32": 0,
+            "33": 0,
+            "34": 0,
+            "35": 0,
+            "36": 0,
+            "37": 0,
+            "38": 0
+          },
+          "Branches": []
+        },
+        "System.Void PBackend.Migrations.Inicial::Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)": {
+          "Lines": {
+            "42": 0,
+            "43": 0,
+            "44": 0,
+            "45": 0
+          },
+          "Branches": []
+        }
+      }
+    },
+    "C:\\ProyectosVisual\\PBackend\\PBackend\\Migrations\\20251204051815_Inicial.Designer.cs": {
+      "PBackend.Migrations.Inicial": {
+        "System.Void PBackend.Migrations.Inicial::BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)": {
+          "Lines": {
+            "19": 0,
+            "21": 0,
+            "22": 0,
+            "23": 0,
+            "25": 0,
+            "27": 0,
+            "28": 0,
+            "29": 0,
+            "30": 0,
+            "31": 0,
+            "32": 0,
+            "33": 0,
+            "34": 0,
+            "35": 0,
+            "36": 0,
+            "37": 0,
+            "38": 0,
+            "39": 0,
+            "40": 0,
+            "41": 0,
+            "42": 0,
+            "43": 0,
+            "44": 0,
+            "45": 0,
+            "46": 0,
+            "47": 0,
+            "48": 0,
+            "49": 0,
+            "50": 0,
+            "51": 0,
+            "52": 0,
+            "53": 0,
+            "54": 0,
+            "55": 0,
+            "56": 0,
+            "57": 0,
+            "58": 0,
+            "59": 0,
+            "61": 0
+          },
+          "Branches": []
+        }
+      }
+    },
+    "C:\\ProyectosVisual\\PBackend\\PBackend\\Migrations\\AppDbContextModelSnapshot.cs": {
+      "PBackend.Migrations.AppDbContextModelSnapshot": {
+        "System.Void PBackend.Migrations.AppDbContextModelSnapshot::BuildModel(Microsoft.EntityFrameworkCore.ModelBuilder)": {
+          "Lines": {
+            "16": 0,
+            "18": 0,
+            "19": 0,
+            "20": 0,
+            "22": 0,
+            "24": 0,
+            "25": 0,
+            "26": 0,
+            "27": 0,
+            "28": 0,
+            "29": 0,
+            "30": 0,
+            "31": 0,
+            "32": 0,
+            "33": 0,
+            "34": 0,
+            "35": 0,
+            "36": 0,
+            "37": 0,
+            "38": 0,
+            "39": 0,
+            "40": 0,
+            "41": 0,
+            "42": 0,
+            "43": 0,
+            "44": 0,
+            "45": 0,
+            "46": 0,
+            "47": 0,
+            "48": 0,
+            "49": 0,
+            "50": 0,
+            "51": 0,
+            "52": 0,
+            "53": 0,
+            "54": 0,
+            "55": 0,
+            "56": 0,
+            "58": 0
+          },
+          "Branches": []
+        }
+      }
+    },
+    "C:\\ProyectosVisual\\PBackend\\PBackend\\Entities\\MarcaAuto.cs": {
+      "PBackend.Entities.MarcaAuto": {
+        "System.Int32 PBackend.Entities.MarcaAuto::get_Id()": {
+          "Lines": {
+            "11": 12
+          },
+          "Branches": []
+        },
+        "System.String PBackend.Entities.MarcaAuto::get_Nombre()": {
+          "Lines": {
+            "16": 27
+          },
+          "Branches": []
+        }
+      }
+    },
+    "C:\\ProyectosVisual\\PBackend\\PBackend\\Data\\AppDbContext.cs": {
+      "PBackend.Data.AppDbContext": {
+        "Microsoft.EntityFrameworkCore.DbSet`1<PBackend.Entities.MarcaAuto> PBackend.Data.AppDbContext::get_MarcasAutos()": {
+          "Lines": {
+            "18": 4
+          },
+          "Branches": []
+        },
+        "System.Void PBackend.Data.AppDbContext::OnModelCreating(Microsoft.EntityFrameworkCore.ModelBuilder)": {
+          "Lines": {
+            "26": 2,
+            "27": 2,
+            "30": 2,
+            "31": 2,
+            "32": 2,
+            "33": 2,
+            "34": 2,
+            "35": 2
+          },
+          "Branches": []
+        },
+        "System.Void PBackend.Data.AppDbContext::.ctor(Microsoft.EntityFrameworkCore.DbContextOptions`1<PBackend.Data.AppDbContext>)": {
+          "Lines": {
+            "11": 2,
+            "12": 2,
+            "13": 2
+          },
+          "Branches": []
+        }
+      }
+    },
+    "C:\\ProyectosVisual\\PBackend\\PBackend\\Controllers\\MarcasAutosController.cs": {
+      "PBackend.Controllers.MarcasAutosController": {
+        "System.Void PBackend.Controllers.MarcasAutosController::.ctor(PBackend.Data.AppDbContext)": {
+          "Lines": {
+            "18": 1,
+            "19": 1,
+            "20": 1,
+            "21": 1
+          },
+          "Branches": []
+        }
+      },
+      "PBackend.Controllers.MarcasAutosController/<Get>d__2": {
+        "System.Void PBackend.Controllers.MarcasAutosController/<Get>d__2::MoveNext()": {
+          "Lines": {
+            "29": 1,
+            "30": 1,
+            "31": 1,
+            "32": 1
+          },
+          "Branches": []
+        }
+      }
+    }
+  }
+}

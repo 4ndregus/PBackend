@@ -1,0 +1,32 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:16
+    container_name: pbackend-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: P455word!
+      POSTGRES_DB: MarcasAutosDb
+    ports:
+      - "5433:5432"
+    volumes:
+      - pbackend_pgdata:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: PBackend/Dockerfile
+    container_name: pbackend-api
+    restart: always
+    depends_on:
+      - db
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__DefaultConnection: "Host=db;Port=5432;Database=MarcasAutosDb;Username=postgres;Password=P455word!"
+    ports:
+      - "5001:8080"
+
+volumes:
+  pbackend_pgdata:
